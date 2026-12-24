@@ -1,0 +1,3 @@
+{
+  "install": "make gotestsum envtest ginkgo ginkgo-top dep-crds kubectl yq kind helm helm-unittest-plugin kueuectl compile-crd-manifests && (cd cmd/kueueviz/backend && go mod download) && (cd test/helm && go mod download) && ./bin/setup-envtest use \"${ENVTEST_K8S_VERSION:-1.37}\" -p path >/dev/null"
+}
